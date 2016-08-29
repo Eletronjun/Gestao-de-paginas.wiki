@@ -22,7 +22,23 @@
 
 [3.4 Methods](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#34-methods)
 
+[3.5. Method Arguments](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#35-method-arguments)
 
+[3.6. Abstract, final, and static](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#36-abstract-final-and-static)
+
+[4. Control Structures](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#4-control-structures)
+
+[4.1. if, elseif, else](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#41--if-elseif-else)
+
+[4.2. switch, case](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#42-switch-case)
+
+[4.3. while, do while](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#43-while-do-while)
+
+[4.4. for](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#44-for)
+
+[4.5. foreach](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#45-foreach)
+
+[4.6. try, catch](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#56-try-catch)
 
 1. Overview
 -----------
@@ -216,7 +232,7 @@ The general style rules for control structures are as follows:
 
 The body of each structure MUST be enclosed by braces. This standardizes how the structures look, and reduces the likelihood of introducing errors as new lines get added to the body.
 
-### 5.1.  if, elseif, else
+### 4.1.  if, elseif, else
 
 An `if` structure looks like the following. Note the placement of parentheses, spaces, and braces; and that else and elseif are on the same line as the closing brace from the earlier body.
 
@@ -232,7 +248,7 @@ if ($expr1) {
 ~~~
 The keyword elseif SHOULD be used instead of else if so that all control keywords look like single words.
 
-### 5.2. switch, case
+### 4.2. switch, case
 
 A switch structure looks like the following. Note the placement of parentheses, spaces, and braces. The case statement MUST be indented once from switch, and the break keyword (or other terminating keyword) MUST be indented at the same level as the case body. There MUST be a comment such as // no break when fall-through is intentional in a non-empty case body.
 ~~~php
@@ -255,7 +271,7 @@ switch ($expr) {
 }
 ~~~
 
-### 5.3. while, do while
+### 4.3. while, do while
 
 A while statement looks like the following. Note the placement of parentheses, spaces, and braces.
 
@@ -275,7 +291,7 @@ do {
 } while ($expr);
 ~~~
 
-### 5.4. for
+### 4.4. for
 
 A for statement looks like the following. Note the placement of parentheses, spaces, and braces.
 
@@ -286,7 +302,7 @@ for ($i = 0; $i < 10; $i++) {
 }
 ~~~
 
-### 5.5. foreach
+### 4.5. foreach
 
 A foreach statement looks like the following. Note the placement of parentheses, spaces, and braces.
 
@@ -297,7 +313,7 @@ foreach ($iterable as $key => $value) {
 }
 ~~~
 
-### 5.6. try, catch
+### 4.6. try, catch
 
 A try catch block looks like the following. Note the placement of parentheses, spaces, and braces.
 

@@ -1,0 +1,1 @@
+Module EletronJun management system, júnior company of electronic engineering, responsible for basic software structure and management of page creation and editing for outreach activities and information publications.

@@ -1,4 +1,4 @@
-# summary
+# Summary
 
 [1. Overview](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#1-overview)
 
@@ -63,6 +63,20 @@ Every convention adopted here was based on the [PSR-2](http://www.php-fig.org/ps
 - PHP code MUST use only UTF-8.
 - All PHP files MUST end with a single blank line.
 - The closing ?> tag MUST be omitted from files containing only PHP.
+- At the beginning of the file with php code, there must be a header citing:
+1. @category : used at "page" level (e.g. file) - organizes packages into categories
+2. @package {name} : associates a file or class with a package-name
+3. @author {name} <{email}> : indicates who the author of a class is
+4. @license {url} {title} : declares a link to a license agreement
+5. @link {url} {text} : any url (including http, mailto, ftp, etc.) and optional description
+~~~php
+<?php
+    @package dao
+    @author Fulano <fulano@eletronjun.com.br>
+    @license MIT License
+    @link http://eletronjun.com.br/pagina.php
+
+~~~
 
 ### 2.2. Line
 
@@ -152,10 +166,22 @@ class ClassName
 
 - Method names MUST NOT be declared with a space after the method name. The opening brace MUST go on its own line, and the closing brace MUST go on the next line following the body. There MUST NOT be a space after the opening parenthesis, and there MUST NOT be a space before the closing parenthesis.
 
+-The method should be documented using the following notations:
+1. description of Method.
+2. @param {type} {$name} {description} : defines a method or function parameter's type
+3.  @return {type} {description} : defines the return-type of a function or method
+
 ~~~php
 class ClassName
 {
-    public function fooBarBaz($arg1, &$arg2, $arg3 = [])
+    /**
+     * Method for calculating the arithmetic average of two or three notes
+     * @param double $grade1 Grade 1 received by the student
+     * @param double $grade2 Grade 2 received by the student
+     * @param double $grade3 Grade 3 received by the student
+     * @return double average calculated
+     */
+    public function calculateAverage($grade1, $grade2, $grade3 = 0)
     {
         // method body
     }

@@ -38,7 +38,7 @@
 
 [4.5. foreach](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#45-foreach)
 
-[4.6. try, catch](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#56-try-catch)
+[4.6. try, catch](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#46-try-catch)
 
 1. Overview
 -----------

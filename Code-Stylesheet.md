@@ -1,3 +1,5 @@
+Every convention adopted here was based on the [PSR-2](http://www.php-fig.org/psr/psr-2/)
+
 1. Overview
 -----------
 

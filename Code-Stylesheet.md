@@ -1,8 +1,33 @@
-Every convention adopted here was based on the [PSR-2](http://www.php-fig.org/psr/psr-2/)
+# summary
+
+[1. Overview](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#1-overview)
+
+[2. General](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#2-general)
+
+[2.1. Files](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#21-files)
+
+[2.2. Line](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#22-line)
+
+[2.3. Indenting](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#23-indenting)
+
+[2.4. Keywords and True/False/Null](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#24-keywords-and-truefalsenull)
+
+[3. Class Constants, Properties, and Methods](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#3-class-constants-properties-and-methods)
+
+[3.1. Extends and Implements](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#31-extends-and-implements)
+
+[3.2. Constants](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#32-constants)
+
+[3.3 Properties](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#33-properties)
+
+[3.4 Methods](https://github.com/Eletronjun/Gestao-de-paginas/wiki/Code-Stylesheet#34-methods)
+
+
 
 1. Overview
 -----------
 
+Every convention adopted here was based on the [PSR-2](http://www.php-fig.org/psr/psr-2/)
 - Class names MUST be declared in `StudlyCaps`.
 - Class constants MUST be declared in all upper case with underscore separators.
 - Method names MUST be declared in `camelCase`
@@ -87,7 +112,7 @@ class Foo
 }
 ~~~
 
-### 3.2. Properties
+### 3.3. Properties
 - Using `$under_score` to name from proprieties.
 
 - The var keyword MUST NOT be used to declare a property.
@@ -103,7 +128,7 @@ class ClassName
 }
 ~~~
 
-### 3.3. Methods
+### 3.4. Methods
 
 - Method names MUST be declared in `camelCase()`.
 
@@ -121,7 +146,7 @@ class ClassName
 }
 ~~~
 
-### 3.4. Method Arguments
+### 3.5. Method Arguments
 
 - In the argument list, there MUST NOT be a space before each comma, and there MUST be one space after each comma.
 
@@ -155,7 +180,7 @@ class ClassName
     }
 }
 ~~~
-### 3.5. Abstract, final, and static
+### 3.6. Abstract, final, and static
 
 - When present, the abstract and final declarations MUST precede the visibility declaration.
 
